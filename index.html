@@ -1,0 +1,503 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#FFF7EF">
+  <meta name="description" content="KOYASH — тёплый сервис персонального подбора уходовой косметики с понятным объяснением каждого выбора.">
+  <title>KOYASH — косметика должна служить тебе</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">К содержимому</a>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a class="logo" href="#top" aria-label="KOYASH, на главную">
+        <img src="assets/koyash-logo.svg" alt="KOYASH">
+      </a>
+
+      <nav class="nav" aria-label="Основная навигация">
+        <a href="#story">Зачем это нужно</a>
+        <a href="#dialogue">Как проходит подбор</a>
+        <a href="#result-preview">Что получишь</a>
+        <a href="#questions">Вопросы</a>
+      </nav>
+
+      <div class="header__actions">
+        <button class="profile-chip" id="openProfile" type="button">Профиль <span id="savedCountHeader">0</span></button>
+        <button class="button button--primary header__cta" data-open-dialogue>Начать подбор</button>
+        <button class="menu-button" id="menuButton" aria-label="Открыть меню" aria-expanded="false"><span></span><span></span></button>
+      </div>
+    </div>
+
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#story" data-close-menu>Зачем это нужно</a>
+      <a href="#dialogue" data-close-menu>Как проходит подбор</a>
+      <a href="#result-preview" data-close-menu>Что получишь</a>
+      <a href="#questions" data-close-menu>Вопросы</a>
+      <button class="profile-chip profile-chip--wide" id="openProfileMobile" type="button" data-close-menu>Профиль <span id="savedCountMobile">0</span></button>
+      <button class="button button--primary" data-open-dialogue data-close-menu>Начать подбор</button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="container hero__grid">
+        <div class="hero__copy reveal">
+          <span class="eyebrow">независимый подбор ухода</span>
+          <h1>Косметика должна служить <em>тебе</em>,<br>а не ты — косметике</h1>
+          <p class="hero__lead">KOYASH помогает собрать понятную косметичку из существующих средств на рынке: без давления, без лишних банок и с честным объяснением каждого выбора.</p>
+
+          <div class="hero__actions-block">
+            <button class="button button--primary button--large" data-open-dialogue>Поговорить с бабушкой</button>
+            <a class="button button--secondary button--large" href="#story">Сначала посмотреть</a>
+          </div>
+
+          <div class="hero__trust">
+            <span>Независимый подход</span>
+            <span>Понятные объяснения</span>
+            <span>Тёплый тон без назидательности</span>
+          </div>
+        </div>
+
+        <div class="hero__visual reveal">
+          <div class="conversation-card">
+            <div class="conversation-card__top">
+              <span>Как это ощущается</span>
+              <b>разговор, а не анкета</b>
+            </div>
+
+            <div class="chat-preview">
+              <div class="bubble bubble--grandma">
+                <span class="bubble__name">Бабушка KOYASH</span>
+                <p>Солнышко, давай спокойно разберёмся. Что сейчас больше всего беспокоит кожу?</p>
+              </div>
+
+              <div class="bubble bubble--user">
+                <p>Сухость, чувствительность и хочется убрать лишнее из ухода.</p>
+              </div>
+
+              <div class="bubble bubble--grandma bubble--note">
+                <p>Поняла. Значит, будем собирать мягкую, короткую и понятную косметичку — без лишних шагов.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="side-note side-note--top">«Кояшым» — это тёплое обращение: «солнышко моё»</div>
+          <div class="side-note side-note--bottom">Уход должен облегчать жизнь, а не усложнять её</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section story" id="story">
+      <div class="container story__grid">
+        <div class="story__main reveal">
+          <span class="eyebrow">почему вообще это нужно</span>
+          <h2>Уход давно перестал быть простым — хотя должен им быть</h2>
+          <p class="story__lead">Обычно человек приходит за понятной рекомендацией, а получает слишком много шума: обещания брендов, длинные составы, противоречивые советы и ощущение, что ошибиться очень легко.</p>
+          <p>KOYASH нужен не для того, чтобы продать больше. Он нужен для другого: помочь спокойно понять, что действительно подходит именно тебе, а что можно оставить на полке магазина.</p>
+        </div>
+
+        <div class="story__cards reveal">
+          <article>
+            <b>01</b>
+            <h3>Слишком много советов</h3>
+            <p>Один советует кислоту, другой — масло, третий говорит купить всё сразу. В итоге становится только тревожнее.</p>
+          </article>
+          <article>
+            <b>02</b>
+            <h3>Сложные составы</h3>
+            <p>Тексты на упаковке звучат как экзамен, хотя человек просто хочет понять, подойдёт средство или нет.</p>
+          </article>
+          <article>
+            <b>03</b>
+            <h3>Лишние траты</h3>
+            <p>На полке копятся банки, которые так и не стали «любимыми», потому что были куплены вслепую.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reasons">
+      <div class="container reasons__wrap">
+        <div class="reasons__heading reveal">
+          <span class="eyebrow">почему KOYASH ощущается иначе</span>
+          <h2>Здесь не пытаются впечатлить. Здесь пытаются помочь.</h2>
+        </div>
+
+        <div class="reasons__grid">
+          <article class="reveal">
+            <h3>Не запугиваем</h3>
+            <p>Никаких страшилок о том, что кожа «срочно стареет» и без новой баночки всё пропало.</p>
+          </article>
+          <article class="reveal">
+            <h3>Объясняем простыми словами</h3>
+            <p>Каждое средство приходит не само по себе, а вместе с ответом на вопрос: зачем оно здесь.</p>
+          </article>
+          <article class="reveal">
+            <h3>Собираем по жизни, а не по моде</h3>
+            <p>Учитываются не только задачи кожи, но и бюджет, комфорт, привычки и то, насколько сложный уход тебе вообще нужен.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section dialogue" id="dialogue">
+      <div class="container dialogue__grid">
+        <div class="dialogue__copy reveal">
+          <span class="eyebrow">как проходит подбор</span>
+          <h2>Не форма с полями, а спокойный диалог</h2>
+          <p>Мы построили подбор так, будто рядом сидит человек, который хочет помочь и задаёт вопросы по одному — без спешки и без лишней сухости.</p>
+          <ul class="dialogue__list">
+            <li>Сначала — базовые вещи: возраст и тип кожи.</li>
+            <li>Потом — задачи, бюджет и то, чего лучше избегать.</li>
+            <li>В конце — аккуратная косметичка с объяснением и порядком применения.</li>
+          </ul>
+        </div>
+
+        <div class="dialogue__flow reveal">
+          <article class="flow-card">
+            <span>шаг 1</span>
+            <h3>Бабушка спрашивает</h3>
+            <p>Что сейчас беспокоит, какой уход хочется и насколько сложной должна быть схема.</p>
+          </article>
+          <article class="flow-card flow-card--accent">
+            <span>шаг 2</span>
+            <h3>Мы аккуратно отбираем</h3>
+            <p>Смотрим на задачи, ограничения, бюджет и собираем подходящие позиции в понятную систему.</p>
+          </article>
+          <article class="flow-card">
+            <span>шаг 3</span>
+            <h3>Ты получаешь результат</h3>
+            <p>Не просто список, а готовую косметичку: зачем нужен каждый шаг и как им пользоваться.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section result-preview" id="result-preview">
+      <div class="container result-preview__grid">
+        <div class="result-preview__copy reveal">
+          <span class="eyebrow">что будет в результате</span>
+          <h2>Подборка, с которой понятно, что делать дальше</h2>
+          <p>Вместо россыпи непонятных карточек ты получаешь собранную косметичку: 5–10 средств, порядок применения и объяснение по каждому пункту.</p>
+          <div class="quote-card">«Солнышко, здесь нет лишнего. Этот крем нужен, потому что поддерживает защитный барьер, а актив выбран под твою задачу и не конфликтует с тем, что ты исключила».</div>
+        </div>
+
+        <div class="routine-card reveal">
+          <div class="routine-card__top">
+            <span>пример результата</span>
+            <b>твой уход по шагам</b>
+          </div>
+
+          <article>
+            <small>утро</small>
+            <h3>Мягкое очищение</h3>
+            <p>Чтобы убрать загрязнения и не пересушить кожу.</p>
+          </article>
+          <article>
+            <small>после очищения</small>
+            <h3>Увлажняющий шаг</h3>
+            <p>Для комфорта, поддержки барьера и спокойной реакции кожи.</p>
+          </article>
+          <article>
+            <small>дополнительно</small>
+            <h3>Средство под твою задачу</h3>
+            <p>Например, для сухости, чувствительности, неровного тона или склонности к высыпаниям.</p>
+          </article>
+          <article>
+            <small>каждое утро</small>
+            <h3>Защита от солнца</h3>
+            <p>Чтобы уход был не только приятным, но и по-настоящему полезным.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section honesty">
+      <div class="container honesty__grid">
+        <div class="section-heading reveal">
+          <span class="eyebrow">честные границы</span>
+          <h2>Что важно сказать прямо</h2>
+        </div>
+
+        <div class="honesty__cards reveal">
+          <article>
+            <h3>Это не медицинская консультация</h3>
+            <p>Подбор помогает сориентироваться в уходе, но не заменяет врача.</p>
+          </article>
+          <article>
+            <h3>Мы не обещаем чудес</h3>
+            <p>Хороший уход — это не магия, а аккуратный, понятный и подходящий тебе набор средств.</p>
+          </article>
+          <article>
+            <h3>Всегда лучше вводить новое постепенно</h3>
+            <p>Перед новым средством нужен патч-тест, особенно если кожа чувствительная.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section callout">
+      <div class="container callout__inner reveal">
+        <div>
+          <span class="eyebrow">если хочется уже попробовать</span>
+          <h2>Давай спокойно соберём косметичку</h2>
+          <p>Подбор займёт несколько минут и ощущается как короткий разговор.</p>
+        </div>
+        <button class="button button--dark button--large" data-open-dialogue>Начать подбор</button>
+      </div>
+    </section>
+
+    <section class="section questions" id="questions">
+      <div class="container questions__grid">
+        <div class="section-heading reveal">
+          <span class="eyebrow">частые вопросы</span>
+          <h2>Если коротко</h2>
+        </div>
+
+        <div class="faq__list reveal">
+          <details>
+            <summary>KOYASH что-то продаёт?<span>+</span></summary>
+            <p>Нет. Это сервис подбора ухода, а не магазин и не собственная линейка косметики.</p>
+          </details>
+          <details>
+            <summary>Что я получу после подбора?<span>+</span></summary>
+            <p>Собранную косметичку с объяснением по каждому средству, примерным бюджетом и порядком применения.</p>
+          </details>
+          <details>
+            <summary>Можно ли сохранить результат?<span>+</span></summary>
+            <p>Да. Готовую подборку можно сохранить в профиль и вернуться к ней позже.</p>
+          </details>
+          <details>
+            <summary>Что делать, если подбор не подошёл?<span>+</span></summary>
+            <p>Можно аккуратно пересобрать его: изменить ответы, сократить количество шагов или уточнить ограничения.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <img src="assets/koyash-logo.svg" alt="KOYASH">
+        <p>Тёплый сервис персонального подбора уходовой косметики.</p>
+      </div>
+      <div class="footer__links">
+        <a href="#story">Зачем это нужно</a>
+        <a href="#dialogue">Как проходит подбор</a>
+        <a href="#questions">Вопросы</a>
+      </div>
+      <div class="footer__meta">
+        <button class="profile-chip profile-chip--footer" id="openProfileFooter" type="button">Открыть профиль <span id="savedCountFooter">0</span></button>
+        <span>© <b id="year"></b> KOYASH</span>
+      </div>
+    </div>
+    <div class="container footer__disclaimer">Рекомендации носят информационный характер и не являются медицинской консультацией. Перед применением нового средства сделай патч-тест; при заболеваниях кожи лучше обратиться к дерматологу.</div>
+  </footer>
+
+  <div class="dialog-overlay" id="dialogOverlay" aria-hidden="true">
+    <div class="dialog-window" role="dialog" aria-modal="true" aria-labelledby="dialogTitle">
+      <header class="dialog-window__header">
+        <div>
+          <span>Диалог с бабушкой KOYASH</span>
+          <strong id="dialogStepLabel">Вопрос 1 из 8</strong>
+        </div>
+        <button id="dialogClose" aria-label="Закрыть подбор">×</button>
+      </header>
+
+      <div class="dialog-window__progress"><i><em id="progressBar"></em></i><span id="dialogStepPercent">13%</span></div>
+
+      <form id="dialogForm" class="dialog-window__body" novalidate>
+        <section class="dialog-step is-active" data-step="0">
+          <div class="message message--grandma">
+            <span class="message__author">Бабушка KOYASH</span>
+            <h2 id="dialogTitle">Сколько тебе лет, солнышко?</h2>
+            <p>Возраст помогает подобрать уход бережно и без лишних обещаний.</p>
+          </div>
+          <label class="age-input">
+            <span>Твой ответ</span>
+            <div><input type="number" name="age" min="14" max="90" placeholder="Например, 27" required><small>лет</small></div>
+          </label>
+          <p class="field-error" data-error="age"></p>
+        </section>
+
+        <section class="dialog-step" data-step="1">
+          <div class="message message--grandma">
+            <span class="message__author">Бабушка KOYASH</span>
+            <h2>Как кожа ведёт себя чаще всего?</h2>
+            <p>Если сомневаешься — ничего страшного, можно выбрать «не уверена».</p>
+          </div>
+          <div class="choice-grid choice-grid--three">
+            <label class="choice-card"><input type="radio" name="skinType" value="dry" required><b>Сухая</b><small>Часто стягивает, может шелушиться</small></label>
+            <label class="choice-card"><input type="radio" name="skinType" value="oily"><b>Жирная</b><small>Блеск появляется быстро</small></label>
+            <label class="choice-card"><input type="radio" name="skinType" value="combination"><b>Комбинированная</b><small>Разные зоны ведут себя по-разному</small></label>
+            <label class="choice-card"><input type="radio" name="skinType" value="normal"><b>Нормальная</b><small>Обычно ощущается комфортно</small></label>
+            <label class="choice-card"><input type="radio" name="skinType" value="sensitive"><b>Чувствительная</b><small>Легко краснеет или раздражается</small></label>
+            <label class="choice-card"><input type="radio" name="skinType" value="unsure"><b>Не уверена</b><small>Разберёмся по остальным ответам</small></label>
+          </div>
+        </section>
+
+        <section class="dialog-step" data-step="2">
+          <div class="message message--grandma">
+            <span class="message__author">Бабушка KOYASH</span>
+            <h2>Что сейчас хочется поправить в первую очередь?</h2>
+            <p>Можно выбрать несколько пунктов. Ничего лишнего мы тебе не навяжем.</p>
+          </div>
+          <div class="choice-grid choice-grid--two compact-choices">
+            <label class="choice-card"><input type="checkbox" name="issues" value="acne"><b>Акне и высыпания</b></label>
+            <label class="choice-card"><input type="checkbox" name="issues" value="pores"><b>Расширенные поры</b></label>
+            <label class="choice-card"><input type="checkbox" name="issues" value="dryness"><b>Сухость и шелушение</b></label>
+            <label class="choice-card"><input type="checkbox" name="issues" value="sensitivity"><b>Чувствительность</b></label>
+            <label class="choice-card"><input type="checkbox" name="issues" value="wrinkles"><b>Морщины и упругость</b></label>
+            <label class="choice-card"><input type="checkbox" name="issues" value="tone"><b>Неровный тон</b></label>
+          </div>
+          <p class="field-error" data-error="issues"></p>
+        </section>
+
+        <section class="dialog-step" data-step="3">
+          <div class="message message--grandma">
+            <span class="message__author">Бабушка KOYASH</span>
+            <h2>Какой бюджет тебе сейчас комфортен?</h2>
+            <p>Более дорогое средство не считается лучшим автоматически. Мы просто подстроим подбор под твой ритм жизни.</p>
+          </div>
+          <div class="choice-grid choice-grid--three">
+            <label class="choice-card choice-card--text"><input type="radio" name="budget" value="budget" required><b>Бюджетный</b><small>Доступная и рабочая база</small></label>
+            <label class="choice-card choice-card--text"><input type="radio" name="budget" value="middle"><b>Средний</b><small>Баланс цены и комфорта</small></label>
+            <label class="choice-card choice-card--text"><input type="radio" name="budget" value="high"><b>Высокий</b><small>Можно рассматривать более дорогие формулы</small></label>
+          </div>
+        </section>
+
+        <section class="dialog-step" data-step="4">
+          <div class="message message--grandma">
+            <span class="message__author">Бабушка KOYASH</span>
+            <h2>Есть что-то, чего лучше избегать?</h2>
+            <p>Если у тебя есть аллергии или нежелательные компоненты, напиши их через запятую. Этот шаг можно пропустить.</p>
+          </div>
+          <label class="text-field">
+            <span>Ингредиенты или ограничения</span>
+            <textarea name="allergies" placeholder="Например: отдушка, эфирные масла"></textarea>
+            <small>Мы не будем предлагать средства, где эти слова встречаются в составе или предупреждениях.</small>
+          </label>
+        </section>
+
+        <section class="dialog-step" data-step="5">
+          <div class="message message--grandma">
+            <span class="message__author">Бабушка KOYASH</span>
+            <h2>Что для тебя важнее всего в уходе?</h2>
+            <p>Эта настройка помогает понять, какой характер у твоей косметички.</p>
+          </div>
+          <div class="choice-grid choice-grid--two">
+            <label class="choice-card choice-card--text"><input type="radio" name="value" value="balance" required><b>Баланс</b><small>Чтобы всё было разумно и без перегиба</small></label>
+            <label class="choice-card choice-card--text"><input type="radio" name="value" value="minimalism"><b>Минимализм</b><small>Чем меньше шагов, тем лучше</small></label>
+            <label class="choice-card choice-card--text"><input type="radio" name="value" value="luxury"><b>Комфорт и удовольствие</b><small>Текстуры и ощущения тоже важны</small></label>
+            <label class="choice-card choice-card--text"><input type="radio" name="value" value="ethics"><b>Бережность к животным</b><small>Хочу, чтобы это было учтено в первую очередь</small></label>
+          </div>
+        </section>
+
+        <section class="dialog-step" data-step="6">
+          <div class="message message--grandma">
+            <span class="message__author">Бабушка KOYASH</span>
+            <h2>Насколько подробный уход тебе сейчас нужен?</h2>
+            <p>Одним нужен базовый и короткий путь, другим — более внимательный.</p>
+          </div>
+          <div class="choice-list">
+            <label><input type="radio" name="experience" value="beginner" required><i></i><span><b>Простой</b><small>Хочу понятную основу без перегруза</small></span></label>
+            <label><input type="radio" name="experience" value="intermediate"><i></i><span><b>Средний</b><small>Готова к нескольким шагам и одному активу</small></span></label>
+            <label><input type="radio" name="experience" value="advanced"><i></i><span><b>Более подробный</b><small>Разбираюсь в уходе и готова к точечной настройке</small></span></label>
+          </div>
+        </section>
+
+        <section class="dialog-step" data-step="7">
+          <div class="message message--grandma">
+            <span class="message__author">Бабушка KOYASH</span>
+            <h2>Нужно ли учесть дополнительные пожелания?</h2>
+            <p>Если захочешь, мы оставим только средства без компонентов животного происхождения и средства марок, которые не тестируют продукцию на животных.</p>
+          </div>
+          <div class="switch-list">
+            <label><span><b>Без компонентов животного происхождения</b><small>Подбирать только такие средства</small></span><input type="checkbox" name="vegan"><i></i></label>
+            <label><span><b>Марки без тестирования на животных</b><small>Сделать это обязательным условием</small></span><input type="checkbox" name="crueltyFree"><i></i></label>
+          </div>
+          <div class="quiz-note">После этого мы соберём косметичку и покажем её в удобном виде — с порядком применения и объяснением каждого шага.</div>
+        </section>
+
+        <div class="dialog-window__nav">
+          <button type="button" class="button button--secondary" id="dialogBack" disabled>Назад</button>
+          <button type="button" class="button button--primary" id="dialogNext">Дальше</button>
+        </div>
+      </form>
+
+      <section class="loading" id="loading">
+        <div class="loading__sun"><i></i></div>
+        <h2>Собираем косметичку</h2>
+        <p>Смотрим на задачи, бюджет, ограничения и характер ухода.</p>
+        <div class="loading__bars"><i></i><i></i><i></i></div>
+      </section>
+
+      <section class="result" id="result">
+        <div class="result__head">
+          <div>
+            <span class="quiz-kicker">Готово, солнышко</span>
+            <h2 id="resultTitle">Твоя косметичка</h2>
+            <p id="resultIntro"></p>
+          </div>
+          <div class="result__count"><b id="productCount">7</b><span>средств</span></div>
+        </div>
+
+        <div class="result__tags" id="resultTags"></div>
+        <div class="result__notice" id="resultNotice"></div>
+
+        <div class="result__summary">
+          <div><span>Ориентировочная стоимость</span><b id="totalPrice">—</b></div>
+          <div><span>Сегмент</span><b id="resultSegment">—</b></div>
+        </div>
+
+        <div class="cosmetic-bag" id="cosmeticBag"></div>
+
+        <div class="result__actions">
+          <button class="button button--primary" id="saveProfile">Сохранить в профиль</button>
+          <button class="button button--secondary" id="refineSelection">Подстроить подбор</button>
+          <button class="button button--text" id="restartDialogue">Пройти заново</button>
+        </div>
+
+        <p class="result__disclaimer">Рекомендации информационные и не заменяют консультацию врача. Перед новым средством сделай патч-тест.</p>
+      </section>
+    </div>
+  </div>
+
+  <div class="refine-overlay" id="refineOverlay" aria-hidden="true">
+    <div class="refine-dialog" role="dialog" aria-modal="true">
+      <button id="refineClose" aria-label="Закрыть">×</button>
+      <span class="quiz-kicker">Давай поправим</span>
+      <h2>Что хочется изменить?</h2>
+      <p>Это поможет быстро пересобрать подбор под тебя.</p>
+      <div class="refine-options">
+        <button data-refine="price">Сделать дешевле</button>
+        <button data-refine="less">Сделать короче</button>
+        <button data-refine="soft">Сделать мягче</button>
+        <button data-refine="other">Просто хочу попробовать иначе</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="profile-overlay" id="profileOverlay" aria-hidden="true">
+    <div class="profile-panel" role="dialog" aria-modal="true" aria-labelledby="profileTitle">
+      <header class="profile-panel__header">
+        <div>
+          <span>Профиль</span>
+          <h2 id="profileTitle">Сохранённые подборки</h2>
+        </div>
+        <button id="profileClose" aria-label="Закрыть профиль">×</button>
+      </header>
+      <div class="profile-panel__body" id="profileContent"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"><i>✓</i><span id="toastText">Готово</span></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
